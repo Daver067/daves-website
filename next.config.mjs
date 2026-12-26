@@ -5,7 +5,7 @@ const nextConfig = {
     return [
       {
         source: "/:path*",
-        destination: "https://youtube.com",
+        destination: "https://www.youtube.com/watch?v=uE-1RPDqJAY",
         permanent: false,
       },
     ];
